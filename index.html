@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ember & Oak Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== TOP BAR ========== -->
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <span>📍 128 Harbor View Blvd, Miami, FL</span>
+      <span class="top-divider">|</span>
+      <span>🕐 Tue–Sun: 5 PM – 11 PM</span>
+      <span class="top-divider">|</span>
+      <span>📞 +1 (305) 555-0274</span>
+    </div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <div class="logo-emblem">E&O</div>
+        <div class="logo-name">
+          <span>Ember <em>&</em> Oak</span>
+          <small>Fine Dining</small>
+        </div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#story">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#ambiance">Ambiance</a>
+        <a href="#chef">The Chef</a>
+        <a href="#events">Events</a>
+        <a href="#testimonials">Reviews</a>
+      </nav>
+      <a href="#reserve" class="btn btn-gold nav-cta">Reserve a Table</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-line"></div>
+      <p class="hero-tag">Miami's Premier Fine Dining</p>
+      <h1 class="hero-title">Where Every Meal<br />Becomes a <em>Memory</em></h1>
+      <p class="hero-desc">A celebration of fire, oak, and season. We craft each dish from locally sourced ingredients, with technique refined over decades.</p>
+      <div class="hero-btns">
+        <a href="#reserve" class="btn btn-gold">Reserve a Table</a>
+        <a href="#menu" class="btn btn-outline">View Menu</a>
+      </div>
+    </div>
+    <div class="hero-awards">
+      <div class="award-item">
+        <span class="award-icon">⭐</span>
+        <div><strong>Michelin</strong><span>Recommended</span></div>
+      </div>
+      <div class="award-sep"></div>
+      <div class="award-item">
+        <span class="award-icon">🏆</span>
+        <div><strong>Best Restaurant</strong><span>Miami 2025</span></div>
+      </div>
+      <div class="award-sep"></div>
+      <div class="award-item">
+        <span class="award-icon">🍷</span>
+        <div><strong>Wine Spectator</strong><span>Award of Excellence</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE STRIP ========== -->
+  <div class="exp-strip">
+    <div class="container">
+      <div class="exp-grid">
+        <div class="exp-item">
+          <span class="exp-icon">🔥</span>
+          <div><strong>Open Fire Cooking</strong><p>Wood-fired ovens & ember grills</p></div>
+        </div>
+        <div class="exp-item">
+          <span class="exp-icon">🌿</span>
+          <div><strong>Farm to Table</strong><p>100% locally sourced produce</p></div>
+        </div>
+        <div class="exp-item">
+          <span class="exp-icon">🍷</span>
+          <div><strong>Curated Wine List</strong><p>800+ labels from global estates</p></div>
+        </div>
+        <div class="exp-item">
+          <span class="exp-icon">🎵</span>
+          <div><strong>Live Jazz</strong><p>Every Friday & Saturday night</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== STORY ========== -->
+  <section class="story" id="story">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-text">
+          <p class="section-tag">Our Story</p>
+          <h2 class="section-title">A Passion for Fire,<br />Flavor & Craft</h2>
+          <div class="divider-line"></div>
+          <p>Ember & Oak was born from a single obsession: the ancient art of cooking with fire. Founded in 2014 by Chef Nicolás Reyes, our restaurant has grown from a 24-seat passion project to Miami's most celebrated dining destination.</p>
+          <p>Every element — from the hand-selected oakwood that fuels our grill to the hand-thrown pottery on your table — is chosen with intention. We believe extraordinary meals are made from extraordinary care.</p>
+          <div class="story-stats">
+            <div class="stat">
+              <span class="stat-num">10+</span>
+              <span class="stat-label">Years of Excellence</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">3</span>
+              <span class="stat-label">Michelin Stars</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">50K+</span>
+              <span class="stat-label">Guests Served</span>
+            </div>
+          </div>
+          <a href="#reserve" class="btn btn-dark">Experience It Yourself</a>
+        </div>
+        <div class="story-images">
+          <div class="si-main"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80" alt="Restaurant Interior" /></div>
+          <div class="si-accent"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80" alt="Dish" /></div>
+          <div class="story-badge">
+            <span>Est.</span>
+            <strong>2014</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MENU ========== -->
+  <section class="menu" id="menu">
+    <div class="menu-bg"></div>
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Culinary Artistry</p>
+        <h2 class="section-title light">A Menu Crafted<br />with Intention</h2>
+        <div class="divider-line center"></div>
+      </div>
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="starters">Starters</button>
+        <button class="tab-btn" data-tab="mains">Main Course</button>
+        <button class="tab-btn" data-tab="desserts">Desserts</button>
+        <button class="tab-btn" data-tab="drinks">Beverages</button>
+      </div>
+
+      <div class="menu-list" id="menuList">
+
+        <!-- STARTERS -->
+        <div class="menu-row" data-cat="starters">
+          <div class="menu-dish-img"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=300&q=80" alt="Burrata" /></div>
+          <div class="menu-dish-info">
+            <div class="dish-header">
+              <h3>Ember-Charred Burrata</h3>
+              <span class="dish-price">$24</span>
+            </div>
+            <p>Wood-roasted heirloom tomatoes, basil oil, aged balsamic, sea salt</p>
+            <div class="dish-tags"><span class="tag-v">Vegetarian</span><span class="tag-s">Chef's Pick</span></div>
+          </div>
+        </div>
+        <div class="menu-row" data-cat="starters">
+          <div class="menu-dish-img"><img src="https://images.unsplash.com/photo-1560717845-968823efbee1?w=300&q=80" alt="Scallop" /></div>
+          <div class="menu-dish-info">
+            <div class="dish-header">
+              <h3>Pan-Seared Scallops</h3>
+              <span class="dish-price">$32</span>
+            </div>
+            <p>Cauliflower purée, crispy capers, truffle foam, Ibérico ham</p>
+            <div class="dish-tags"><span class="tag-s">Signature</span></div>
+          </div>
+        </div>
+        <div class="menu-row" data-cat="starters">
+          <div class="menu-dish-img"><img src="https://images.unsplash.com/photo-1619906084026-a0f75e09e7e3?w=300&q=80" alt="Soup" /></div>
+          <div class="menu-dish-info">
+            <div class="dish-header">
+              <h3>Wild Mushroom Velouté</h3>
+              <span class="dish-price">$18</span>
+            </div>
+            <p>Black truffle shavings, chive cream, sourdough croutons</p>
+            <div class="dish-tags"><span class="tag-v">Vegetarian</span></div>
+          </div>
+        </div>
+
+        <!-- MAINS -->
+        <div class="menu-row" data-cat="mains" style="display:none">
+          <div class="menu-dish-img"><img src="https://images.unsplash.com/photo-1558030006-450675393462?w=300&q=80" alt="Steak" /></div>
+          <div class="menu-dish-info">
+            <div class="dish-header">
+              <h3>Oak-Grilled Ribeye</h3>
+              <span class="dish-price">$72</span>
+            </div>
+            <p>45-day dry-aged, bone marrow butter, roasted garlic, potato gratin</p>
+            <div class="dish-tags"><span class="tag-s">Chef's Pick</span><span class="tag-sig">Signature</span></div>
+          </div>
+        </div>
+        <div class="menu-row" data-cat="mains" style="display:none">
+          <div class="menu-dish-img"><img src="https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=300&q=80" alt="Salmon" /></div>
+          <div class="menu-dish-info">
+            <div class="dish-header">
+              <h3>Cedar-Plank Salmon</h3>
+              <span class="dish-price">$54</span>
+            </div>
+            <p>Miso glaze, pak choi, sesame oil, ponzu beurre blanc</p>
+          </div>
+        </div>
+        <div class="menu-row" data-cat="mains" style="display:none">
+          <div class="menu-dish-img"><img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=300&q=80" alt="Duck" /></div>
+          <div class="menu-dish-info">
+            <div class="dish-header">
+              <h3>Roasted Duck Breast</h3>
+              <span class="dish-price">$62</span>
+            </div>
+            <p>Cherry & port reduction, root vegetable purée, microgreens</p>
+            <div class="dish-tags"><span class="tag-s">Chef's Pick</span></div>
+          </div>
+        </div>
+
+        <!-- DESSERTS -->
+        <div class="menu-row" data-cat="desserts" style="display:none">
+          <div class="menu-dish-img"><img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=300&q=80" alt="Chocolate" /></div>
+          <div class="menu-dish-info">
+            <div class="dish-header">
+              <h3>Valrhona Chocolate Sphere</h3>
+              <span class="dish-price">$22</span>
+            </div>
+            <p>Melting dark chocolate sphere, warm caramel pour, hazelnut praline</p>
+            <div class="dish-tags"><span class="tag-s">Signature</span></div>
+          </div>
+        </div>
+        <div class="menu-row" data-cat="desserts" style="display:none">
+          <div class="menu-dish-img"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=300&q=80" alt="Tart" /></div>
+          <div class="menu-dish-info">
+            <div class="dish-header">
+              <h3>Seasonal Fruit Tart</h3>
+              <span class="dish-price">$18</span>
+            </div>
+            <p>Vanilla bean custard, fresh seasonal fruit, pistachio crumble</p>
+            <div class="dish-tags"><span class="tag-v">Vegetarian</span></div>
+          </div>
+        </div>
+        <div class="menu-row" data-cat="desserts" style="display:none">
+          <div class="menu-dish-img"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=300&q=80" alt="Parfait" /></div>
+          <div class="menu-dish-info">
+            <div class="dish-header">
+              <h3>Crème Brûlée</h3>
+              <span class="dish-price">$16</span>
+            </div>
+            <p>Classic French vanilla, caramelized sugar, fresh raspberry coulis</p>
+            <div class="dish-tags"><span class="tag-v">Vegetarian</span></div>
+          </div>
+        </div>
+
+        <!-- DRINKS -->
+        <div class="menu-row" data-cat="drinks" style="display:none">
+          <div class="menu-dish-img"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=300&q=80" alt="Wine" /></div>
+          <div class="menu-dish-info">
+            <div class="dish-header">
+              <h3>Sommelier's Wine Pairing</h3>
+              <span class="dish-price">$95</span>
+            </div>
+            <p>5-course wine pairing curated by our head sommelier</p>
+            <div class="dish-tags"><span class="tag-s">Sommelier's Choice</span></div>
+          </div>
+        </div>
+        <div class="menu-row" data-cat="drinks" style="display:none">
+          <div class="menu-dish-img"><img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=300&q=80" alt="Cocktail" /></div>
+          <div class="menu-dish-info">
+            <div class="dish-header">
+              <h3>Ember Old Fashioned</h3>
+              <span class="dish-price">$22</span>
+            </div>
+            <p>Smoked bourbon, charred orange peel, Angostura, served over carved ice</p>
+            <div class="dish-tags"><span class="tag-sig">Signature Cocktail</span></div>
+          </div>
+        </div>
+        <div class="menu-row" data-cat="drinks" style="display:none">
+          <div class="menu-dish-img"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=300&q=80" alt="Mocktail" /></div>
+          <div class="menu-dish-info">
+            <div class="dish-header">
+              <h3>Garden Spritz</h3>
+              <span class="dish-price">$16</span>
+            </div>
+            <p>Elderflower, cucumber, fresh mint, sparkling water, house-made citrus cordial</p>
+            <div class="dish-tags"><span class="tag-v">Non-Alcoholic</span></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="menu-footer-note">
+        <p>Seasonal menu · All dishes may contain allergens · Please inform your server of any dietary requirements</p>
+        <a href="#" class="btn btn-outline-light">Download Full Menu PDF</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AMBIANCE ========== -->
+  <section class="ambiance" id="ambiance">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">The Space</p>
+        <h2 class="section-title">An Ambiance<br />Like No Other</h2>
+        <div class="divider-line center"></div>
+      </div>
+      <div class="ambiance-grid">
+        <div class="amb-main"><img src="https://images.unsplash.com/photo-1550966871-3ed3cfd0b30c?w=800&q=80" alt="Restaurant Interior" /></div>
+        <div class="amb-side">
+          <div class="amb-item"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&q=80" alt="Dining Room" /></div>
+          <div class="amb-item"><img src="https://images.unsplash.com/photo-1537047902294-62a40c20a6ae?w=400&q=80" alt="Bar" /></div>
+        </div>
+        <div class="amb-bottom">
+          <div class="amb-item"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=500&q=80" alt="Private Dining" /></div>
+          <div class="amb-item"><img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=500&q=80" alt="Terrace" /></div>
+          <div class="amb-item"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=500&q=80" alt="Chef Kitchen" /></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CHEF ========== -->
+  <section class="chef" id="chef">
+    <div class="chef-bg"></div>
+    <div class="container">
+      <div class="chef-grid">
+        <div class="chef-image">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&q=80" alt="Chef Nicolás Reyes" />
+          <div class="chef-name-card">
+            <strong>Nicolás Reyes</strong>
+            <span>Executive Chef & Founder</span>
+          </div>
+        </div>
+        <div class="chef-text">
+          <p class="section-tag">Meet the Visionary</p>
+          <h2 class="section-title light">The Mind Behind<br />Every Dish</h2>
+          <div class="divider-line"></div>
+          <p>Chef Nicolás trained under Joël Robuchon in Paris before spending years exploring open-fire traditions across South America. His cuisine is a love letter to both worlds — French precision with Latin soul.</p>
+          <p>His philosophy is simple: every ingredient deserves respect. Every guest deserves an experience they'll never forget.</p>
+          <div class="chef-credits">
+            <div class="credit-item">
+              <span class="credit-icon">🏅</span>
+              <span>James Beard Award Nominee 2023</span>
+            </div>
+            <div class="credit-item">
+              <span class="credit-icon">📖</span>
+              <span>Author of "Fire & Finesse" (2022)</span>
+            </div>
+            <div class="credit-item">
+              <span class="credit-icon">🎓</span>
+              <span>Trained at Le Cordon Bleu, Paris</span>
+            </div>
+            <div class="credit-item">
+              <span class="credit-icon">🌍</span>
+              <span>Cooked in 14 countries</span>
+            </div>
+          </div>
+          <blockquote class="chef-quote">
+            "I don't cook food. I tell stories with it."
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EVENTS ========== -->
+  <section class="events" id="events">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Private & Special</p>
+        <h2 class="section-title">Unforgettable Events</h2>
+        <div class="divider-line center"></div>
+      </div>
+      <div class="events-grid">
+        <div class="event-card">
+          <div class="event-img"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&q=80" alt="Private Dining" /></div>
+          <div class="event-info">
+            <span class="event-tag">Private Dining</span>
+            <h3>Exclusive Private Room</h3>
+            <p>Seats up to 20 guests. Customizable menu, personal sommelier, premium service.</p>
+            <a href="#reserve" class="btn btn-dark">Enquire Now</a>
+          </div>
+        </div>
+        <div class="event-card">
+          <div class="event-img"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=600&q=80" alt="Wedding" /></div>
+          <div class="event-info">
+            <span class="event-tag">Weddings</span>
+            <h3>Your Perfect Wedding Dinner</h3>
+            <p>From intimate rehearsal dinners to full reception buyouts, we make your day extraordinary.</p>
+            <a href="#reserve" class="btn btn-dark">Get a Quote</a>
+          </div>
+        </div>
+        <div class="event-card">
+          <div class="event-img"><img src="https://images.unsplash.com/photo-1551818255-e6e10975bc17?w=600&q=80" alt="Corporate" /></div>
+          <div class="event-info">
+            <span class="event-tag">Corporate</span>
+            <h3>Corporate Dining Experiences</h3>
+            <p>Impress clients and celebrate teams with curated tasting menus and professional service.</p>
+            <a href="#reserve" class="btn btn-dark">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Guest Experiences</p>
+        <h2 class="section-title">What Our Guests Say</h2>
+        <div class="divider-line center"></div>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="testi-rating">★★★★★</div>
+          <p>"A transcendent dining experience. The oak-grilled ribeye is the best steak I've eaten anywhere in the world. The ambiance, the service — everything was perfect."</p>
+          <div class="testi-author">
+            <div class="ta-avatar">R</div>
+            <div><strong>Robert Chen</strong><span>Food Critic, Miami Herald</span></div>
+          </div>
+        </div>
+        <div class="testi-card testi-gold">
+          <div class="testi-rating">★★★★★</div>
+          <p>"We celebrated our 10th anniversary here and it was beyond magical. Chef Nicolás even came to our table. The chocolate sphere dessert is worth the trip alone."</p>
+          <div class="testi-author">
+            <div class="ta-avatar">A</div>
+            <div><strong>Anna & Pierre Dupont</strong><span>Anniversary Dinner</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-rating">★★★★★</div>
+          <p>"Our corporate dinner here completely changed how we entertain clients. The private room, curated menu, and impeccable service made a lasting impression."</p>
+          <div class="testi-author">
+            <div class="ta-avatar">D</div>
+            <div><strong>David Osei</strong><span>CEO, Meridian Capital</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="press-logos">
+        <span class="press-label">As Seen In</span>
+        <div class="logos-row">
+          <span>Bon Appétit</span>
+          <span>·</span>
+          <span>Food & Wine</span>
+          <span>·</span>
+          <span>The New York Times</span>
+          <span>·</span>
+          <span>Miami Herald</span>
+          <span>·</span>
+          <span>Condé Nast Traveler</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RESERVATION ========== -->
+  <section class="reserve" id="reserve">
+    <div class="reserve-bg"></div>
+    <div class="container">
+      <div class="reserve-grid">
+        <div class="reserve-text">
+          <p class="section-tag" style="color:var(--gold)">Book a Table</p>
+          <h2 class="section-title light">Join Us for an<br />Unforgettable Evening</h2>
+          <div class="divider-line"></div>
+          <p>Reservations are strongly recommended. For parties of 8 or more, please call us directly.</p>
+          <div class="reserve-info">
+            <div class="ri-item">
+              <span>📅</span><span><strong>Tue – Thu:</strong> 5 PM – 10 PM</span>
+            </div>
+            <div class="ri-item">
+              <span>📅</span><span><strong>Fri – Sat:</strong> 5 PM – 11 PM</span>
+            </div>
+            <div class="ri-item">
+              <span>📅</span><span><strong>Sunday:</strong> 4 PM – 9 PM</span>
+            </div>
+            <div class="ri-item">
+              <span>📞</span><span>+1 (305) 555-0274</span>
+            </div>
+            <div class="ri-item">
+              <span>✉️</span><span>reservations@emberandoak.com</span>
+            </div>
+          </div>
+          <div class="dress-code">
+            <span class="dc-icon">👔</span>
+            <div>
+              <strong>Smart Casual Dress Code</strong>
+              <span>We kindly ask guests to dress appropriately</span>
+            </div>
+          </div>
+        </div>
+        <form class="reserve-form" id="reserveForm">
+          <h3>Make a Reservation</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" placeholder="John" required />
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" placeholder="Smith" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="john@email.com" required />
+            </div>
+            <div class="form-group">
+              <label>Phone</label>
+              <input type="tel" placeholder="+1 305 000 0000" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Date</label>
+              <input type="date" required />
+            </div>
+            <div class="form-group">
+              <label>Time</label>
+              <select>
+                <option value="">Select Time</option>
+                <option>5:00 PM</option>
+                <option>5:30 PM</option>
+                <option>6:00 PM</option>
+                <option>6:30 PM</option>
+                <option>7:00 PM</option>
+                <option>7:30 PM</option>
+                <option>8:00 PM</option>
+                <option>8:30 PM</option>
+                <option>9:00 PM</option>
+                <option>9:30 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Number of Guests</label>
+              <select>
+                <option>1 Guest</option>
+                <option>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4 Guests</option>
+                <option>5 Guests</option>
+                <option>6 Guests</option>
+                <option>7+ (Call us)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Occasion</label>
+              <select>
+                <option value="">Select (Optional)</option>
+                <option>Birthday</option>
+                <option>Anniversary</option>
+                <option>Business Dinner</option>
+                <option>Proposal</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Special Requests</label>
+            <textarea rows="3" placeholder="Dietary requirements, allergies, special setup..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold full-width">Confirm Reservation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="logo-emblem">E&O</div>
+            <div class="logo-name dark">
+              <span>Ember <em>&</em> Oak</span>
+              <small>Fine Dining</small>
+            </div>
+          </div>
+          <p>A celebration of fire, flavor, and the art of gathering. 128 Harbor View Blvd, Miami, FL 33132</p>
+          <div class="footer-social">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">TripAdvisor</a>
+            <a href="#">OpenTable</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#chef">The Chef</a></li>
+            <li><a href="#events">Private Events</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Reservations</h4>
+          <ul>
+            <li><a href="#reserve">Book a Table</a></li>
+            <li><a href="#">Private Dining</a></li>
+            <li><a href="#">Gift Cards</a></li>
+            <li><a href="#">Loyalty Program</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+13055550274">+1 (305) 555-0274</a></li>
+            <li><a href="mailto:hello@emberandoak.com">hello@emberandoak.com</a></li>
+            <li><a href="#">128 Harbor View Blvd</a></li>
+            <li><a href="#">Miami, FL 33132</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Ember & Oak Fine Dining. All Rights Reserved.</p>
+        <div>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
